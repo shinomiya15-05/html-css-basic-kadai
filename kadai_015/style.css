@@ -1,44 +1,44 @@
-body{
+html {
   font-family:"Arial", "Meiryo", sans-serif;
   font-size: 20px;
   text-align: center;
 }
 
-h1 .blue{
+h1 .blue {
   color: skyblue; 
 }
 
-h1 .pink{
+h1 .pink {
   color: rgb(255, 192, 203);
 }
 
-#basic .pink{
+#basic .pink {
   color: rgb(255, 192, 203);
 }
 
-#basic .blue{
+#basic .blue {
   color: skyblue; 
 }
 
-body > .pink{
+body > .pink {
   color: rgb(255, 192, 203);
 }
 
-body > .blue{
+body > .blue {
   color: skyblue;
 }
 
-h1{
+h1 {
   font-family: "Josefin Sans", sans-serif;
-  font-size: 40px;
+  font-size: 2rem;
   letter-spacing: 1.2em;
   text-shadow: 4px 4px 4px rgb(115, 115, 114);
-  border-bottom: 2px solid rgb(115, 115, 114);
+  border-bottom: 3px solid rgb(115, 115, 114);
   width: 100vw;
   text-decoration-thickness: 3px;
   text-decoration-color: rgb(115, 115, 114);
 }
 
-#basic > p{
+#basic > p {
   font-weight: bold;
 }
