@@ -54,7 +54,7 @@ main {
 }
 
 .contents h2::before {
-  content: "⚫︎ ";
+  content: "●";
   color: rgb( 239, 111, 139);
 }
 
@@ -83,8 +83,11 @@ footer a {
   font-size: 20px;
   color: rgb( 255, 255, 255);
 }
+footer a:visited{
+  color: rgb( 193, 234, 251);
+}
 
-footer a:visited {
+footer a:hover {
   color: rgb( 245, 178 , 168);
 }
 
